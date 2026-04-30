@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'AMELIA_EMPLOYEE_BCC_EMAIL' ) ) {
-	define( 'AMELIA_EMPLOYEE_BCC_EMAIL', 'admin@shoalhavenskirmish.com.au' );
+	define( 'AMELIA_EMPLOYEE_BCC_EMAIL', 'admin@example.com' );
 }
 
 if ( ! function_exists( 'amelia_employee_bcc_normalize_email' ) ) {
